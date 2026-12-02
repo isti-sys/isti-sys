@@ -6,7 +6,7 @@ Mahasiswa Teknik Elektro | Program Studi Teknologi Rekayasa Robotika | Politekni
 | Project | Deskripsi | Link |
 | :--- | :--- | :--- |
 | **Delivery Robot** | Robot pengantar barang berbasis PBL | [Lihat Repo](https://github.com/istiqomah/delivery-robot) |
-| **SCARA EPSON RC+** | Simulasi Pick and Place & Palletizing | [Lihat Repo](https://github.com/istiqomah/simulasi-robot-scara-epson-rc-pick-and-place) |
+| **SCARA EPSON RC+** | Simulasi Pick and Place & Palletizing | [Lihat Repo](https://github.com/isti-sys/simulasi-robot-scara-epson-rc-pick-and-place) |
 | **Portofolio Lengkap** | Video demo semua project | [YouTube Saya](https://youtube.com/@USERNAME-KAMU) |
 
 ### 🛠️ Skill
